@@ -1,2 +1,2 @@
 # limusic-aarch64-linux
-https://github.com/SimoHypers/limusic great app but containes ARM appimage for linux. Not official.
+https://github.com/SimoHypers/limusic fork with ARM appimage for linux. Auto update. Not official
